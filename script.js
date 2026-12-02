@@ -22,7 +22,8 @@ const CONFIG = {
    Si pones solo url y la página bloquea los iframes, saldrá en blanco: usa imagen en ese caso. */
 const PROJECTS = [
   {nombre:"Tienda TechStore", desc:"E-commerce de celulares y laptops", url:" https://shequiba09-coder.github.io/tienda_cel/", imagen:"", tema:["#2f8bff","#0a0c1a"]},
-  {nombre:"Web Institucional", desc:"Sitio para colegio con noticias y galería", url:"https://shequiba09-coder.github.io/i.e.republica-de-argentina/", imagen:"", tema:["#9b5cff","#0a0c1a"]},
+  {nombre:"Web Institucional 1", desc:"Sitio para colegio con noticias y galería", url:"https://shequiba09-coder.github.io/i.e.republica-de-argentina/", imagen:"", tema:["#9b5cff","#0a0c1a"]},
+  {nombre:"Web Institucional 2",desc:"Portal educativo con noticias y datos del colegio", url:"https://jhericohuamanquispe-lgtm.github.io/secundaria./" ,tema:["#9b5cff","#0a0c1a"]},
   {nombre:"Chatbot con IA", desc:"Asistente virtual para atención al cliente", url:" https://shequiba09-coder.github.io/ia_atencion_al_cliente/", imagen:"", tema:["#4dffb0","#0a0c1a"]},
   {nombre:"Sistema de Citas", desc:"Reservas online con confirmación por WhatsApp", url:" https://shequiba09-coder.github.io/citas_pasco/", imagen:"", tema:["#ff5fa2","#0a0c1a"]}
 ];
